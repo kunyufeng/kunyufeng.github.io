@@ -18,6 +18,7 @@
   <circle r="2.5" fill="#fff1c5"/>
  </g>
 </defs>
+<g transform="translate(172 0) scale(.88 1) translate(-172 0)">
 <!-- Mouthpiece, ligature and octave mechanism -->
 <path d="M122 14Q172 21 172 43V52H161V43Q161 29 121 20Z" fill="url(#brass)"/>
 <path d="M129 18Q165 26 165 42" stroke="#fff9df" stroke-width="2.2"/>
@@ -66,6 +67,7 @@
 <use href="#guard" transform="translate(205 171)"/>
 <use href="#guard" transform="translate(204 195) rotate(12)"/>
 <path d="M184 123L190 196L179 203L175 195M181 181L195 172M184 189L195 193M174 206Q194 222 209 205" stroke-width="1.6"/>
+</g>
 <path fill="#efa6aa" stroke="none" d="M137 127Q125 126 125 118L130 119L130 115Q138 117 137 127"/>
 <path fill="#ffdf85" stroke="#dea452" stroke-width=".65" d="M212 64Q212 74 218 74Q212 74 212 84Q212 74 206 74Q212 74 212 64"/>
 </svg>
