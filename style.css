@@ -18,7 +18,7 @@ p,figure { margin:0 }
 .role { color:var(--accent); font-weight:550; margin:12px 0 3px }
 .contact { justify-content:center; gap:20px; margin-top:20px; font-size:14px }
 .contact a { gap:6px }
-.orcid { display:inline-block; margin-top:8px; font-size:14px; white-space:nowrap }
+.orcid { display:inline-block; margin-top:8px; font-size:12px; white-space:nowrap }
 .orcid span { margin-left:4px; font-variant-numeric:tabular-nums }
 .contact svg { width:18px; stroke:currentColor; fill:none; stroke-width:1.6; stroke-linejoin:round }
 .interests { padding:19px 12px; border:1px solid var(--line); border-radius:12px; margin-top:34px }
